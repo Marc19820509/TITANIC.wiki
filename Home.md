@@ -7,7 +7,7 @@ Es tracta d'un treball en grup corresponent a l'assignatura Tipologia i cicle de
 2. Marc Alemany Selle
 
 ### Fitxers
-1. PRA2 27-05.Rmd
+1. titanic.Rmd
 És el programa en llenguatge R a executar.
 
 2. train.csv
@@ -24,3 +24,6 @@ Llicència del programa.
 
 6. jgarcia_malemanys_PRA2.pdf
 PDF que dóna resposta a les preguntes exposades a la PRA2.
+
+7. titanic.html
+html del codi del programa titanic.Rmd extret de RStudio mitjançant el Knit
