@@ -26,5 +26,4 @@ Llicència del programa.
 PDF que dóna resposta a les preguntes exposades a la PRA2.
 
 7. titanic.html
-
-     html del codi del programa titanic.Rmd extret de RStudio mitjançant el Knit
+html del codi del programa titanic.Rmd extret de RStudio mitjançant el Knit
