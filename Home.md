@@ -25,5 +25,5 @@ Llicència del programa.
 6. jgarcia_malemanys_PRA2.pdf
 PDF que dóna resposta a les preguntes exposades a la PRA2.
 
-7. titanic.html
+7. ´titanic.html´
 html del codi del programa titanic.Rmd extret de RStudio mitjançant el Knit
